@@ -1,0 +1,382 @@
+Date,Category,Amount,Description
+2025-11-06,Food & Dining,29.25,Sample Food & Dining expense
+2025-11-07,Food & Dining,17.18,Sample Food & Dining expense
+2025-11-07,Entertainment,90.95,Sample Entertainment expense
+2025-11-08,Food & Dining,16.58,Sample Food & Dining expense
+2025-11-08,Food & Dining,52.2,Sample Food & Dining expense
+2025-11-08,Entertainment,111.3,Sample Entertainment expense
+2025-11-09,Food & Dining,51.33,Sample Food & Dining expense
+2025-11-09,Shopping,31.48,Sample Shopping expense
+2025-11-09,Shopping,183.9,Sample Shopping expense
+2025-11-09,Food & Dining,20.92,Sample Food & Dining expense
+2025-11-10,Food & Dining,36.68,Sample Food & Dining expense
+2025-11-10,Transportation,27.1,Sample Transportation expense
+2025-11-10,Food & Dining,13.07,Sample Food & Dining expense
+2025-11-11,Health,50.42,Sample Health expense
+2025-11-11,Shopping,166.54,Sample Shopping expense
+2025-11-12,Entertainment,26.04,Sample Entertainment expense
+2025-11-12,Food & Dining,30.36,Sample Food & Dining expense
+2025-11-13,Shopping,221.48,Sample Shopping expense
+2025-11-14,Food & Dining,54.74,Sample Food & Dining expense
+2025-11-14,Transportation,28.08,Sample Transportation expense
+2025-11-14,Food & Dining,28.82,Sample Food & Dining expense
+2025-11-14,Shopping,173.33,Sample Shopping expense
+2025-11-15,Food & Dining,42.57,Sample Food & Dining expense
+2025-11-16,Health,71.6,Sample Health expense
+2025-11-17,Food & Dining,12.32,Sample Food & Dining expense
+2025-11-18,Transportation,17.43,Sample Transportation expense
+2025-11-18,Shopping,155.81,Sample Shopping expense
+2025-11-18,Entertainment,47.96,Sample Entertainment expense
+2025-11-19,Transportation,47.35,Sample Transportation expense
+2025-11-19,Transportation,24.45,Sample Transportation expense
+2025-11-19,Food & Dining,49.65,Sample Food & Dining expense
+2025-11-19,Food & Dining,51.29,Sample Food & Dining expense
+2025-11-20,Transportation,50.29,Sample Transportation expense
+2025-11-20,Food & Dining,44.89,Sample Food & Dining expense
+2025-11-20,Entertainment,132.97,Sample Entertainment expense
+2025-11-20,Food & Dining,21.36,Sample Food & Dining expense
+2025-11-21,Transportation,36.15,Sample Transportation expense
+2025-11-21,Transportation,24.0,Sample Transportation expense
+2025-11-24,Entertainment,64.87,Sample Entertainment expense
+2025-11-24,Food & Dining,21.28,Sample Food & Dining expense
+2025-11-24,Food & Dining,61.15,Sample Food & Dining expense
+2025-11-25,Health,81.81,Sample Health expense
+2025-11-25,Food & Dining,54.34,Sample Food & Dining expense
+2025-11-26,Food & Dining,64.08,Sample Food & Dining expense
+2025-11-28,Food & Dining,75.95,Sample Food & Dining expense
+2025-11-28,Shopping,215.57,Sample Shopping expense
+2025-11-28,Food & Dining,14.23,Sample Food & Dining expense
+2025-11-28,Shopping,241.24,Sample Shopping expense
+2025-11-29,Entertainment,127.69,Sample Entertainment expense
+2025-11-30,Food & Dining,43.85,Sample Food & Dining expense
+2025-12-01,Utilities,142.95,Sample Utilities expense
+2025-12-01,Health,95.62,Sample Health expense
+2025-12-01,Entertainment,111.21,Sample Entertainment expense
+2025-12-02,Transportation,39.07,Sample Transportation expense
+2025-12-02,Transportation,47.16,Sample Transportation expense
+2025-12-02,Transportation,24.02,Sample Transportation expense
+2025-12-03,Food & Dining,51.95,Sample Food & Dining expense
+2025-12-04,Utilities,51.87,Sample Utilities expense
+2025-12-04,Entertainment,28.08,Sample Entertainment expense
+2025-12-05,Shopping,222.65,Sample Shopping expense
+2025-12-07,Food & Dining,19.59,Sample Food & Dining expense
+2025-12-07,Shopping,158.31,Sample Shopping expense
+2025-12-08,Food & Dining,43.87,Sample Food & Dining expense
+2025-12-08,Transportation,18.63,Sample Transportation expense
+2025-12-08,Transportation,29.91,Sample Transportation expense
+2025-12-10,Food & Dining,62.13,Sample Food & Dining expense
+2025-12-11,Food & Dining,23.77,Sample Food & Dining expense
+2025-12-12,Food & Dining,23.3,Sample Food & Dining expense
+2025-12-12,Transportation,46.52,Sample Transportation expense
+2025-12-12,Food & Dining,67.89,Sample Food & Dining expense
+2025-12-12,Shopping,52.57,Sample Shopping expense
+2025-12-13,Health,96.04,Sample Health expense
+2025-12-14,Food & Dining,44.92,Sample Food & Dining expense
+2025-12-14,Food & Dining,38.88,Sample Food & Dining expense
+2025-12-15,Food & Dining,10.37,Sample Food & Dining expense
+2025-12-16,Food & Dining,66.33,Sample Food & Dining expense
+2025-12-16,Transportation,30.47,Sample Transportation expense
+2025-12-16,Health,101.85,Sample Health expense
+2025-12-17,Food & Dining,31.47,Sample Food & Dining expense
+2025-12-17,Health,67.85,Sample Health expense
+2025-12-17,Entertainment,28.06,Sample Entertainment expense
+2025-12-18,Shopping,66.14,Sample Shopping expense
+2025-12-18,Health,27.03,Sample Health expense
+2025-12-18,Food & Dining,52.86,Sample Food & Dining expense
+2025-12-19,Transportation,49.1,Sample Transportation expense
+2025-12-21,Food & Dining,28.96,Sample Food & Dining expense
+2025-12-22,Food & Dining,38.67,Sample Food & Dining expense
+2025-12-22,Food & Dining,32.95,Sample Food & Dining expense
+2025-12-23,Food & Dining,54.88,Sample Food & Dining expense
+2025-12-24,Food & Dining,25.59,Sample Food & Dining expense
+2025-12-25,Food & Dining,35.37,Sample Food & Dining expense
+2025-12-25,Food & Dining,27.84,Sample Food & Dining expense
+2025-12-25,Food & Dining,41.78,Sample Food & Dining expense
+2025-12-26,Health,74.33,Sample Health expense
+2025-12-26,Food & Dining,69.06,Sample Food & Dining expense
+2025-12-27,Shopping,54.28,Sample Shopping expense
+2025-12-27,Shopping,90.68,Sample Shopping expense
+2025-12-27,Shopping,198.81,Sample Shopping expense
+2025-12-28,Food & Dining,53.85,Sample Food & Dining expense
+2025-12-28,Entertainment,47.81,Sample Entertainment expense
+2025-12-29,Food & Dining,75.74,Sample Food & Dining expense
+2025-12-29,Food & Dining,56.0,Sample Food & Dining expense
+2025-12-30,Food & Dining,34.35,Sample Food & Dining expense
+2025-12-30,Food & Dining,80.94,Sample Food & Dining expense
+2025-12-30,Food & Dining,42.16,Sample Food & Dining expense
+2025-12-31,Food & Dining,78.48,Sample Food & Dining expense
+2025-12-31,Food & Dining,12.9,Sample Food & Dining expense
+2026-01-01,Utilities,74.46,Sample Utilities expense
+2026-01-01,Food & Dining,32.56,Sample Food & Dining expense
+2026-01-01,Shopping,211.53,Sample Shopping expense
+2026-01-02,Shopping,78.63,Sample Shopping expense
+2026-01-03,Utilities,106.37,Sample Utilities expense
+2026-01-03,Utilities,187.05,Sample Utilities expense
+2026-01-04,Shopping,84.77,Sample Shopping expense
+2026-01-04,Food & Dining,68.16,Sample Food & Dining expense
+2026-01-05,Shopping,36.63,Sample Shopping expense
+2026-01-05,Entertainment,65.29,Sample Entertainment expense
+2026-01-06,Shopping,227.55,Sample Shopping expense
+2026-01-06,Shopping,91.7,Sample Shopping expense
+2026-01-06,Entertainment,35.21,Sample Entertainment expense
+2026-01-06,Shopping,226.31,Sample Shopping expense
+2026-01-07,Food & Dining,76.85,Sample Food & Dining expense
+2026-01-07,Food & Dining,69.76,Sample Food & Dining expense
+2026-01-08,Food & Dining,58.17,Sample Food & Dining expense
+2026-01-08,Transportation,25.62,Sample Transportation expense
+2026-01-09,Health,43.84,Sample Health expense
+2026-01-10,Shopping,106.57,Sample Shopping expense
+2026-01-10,Food & Dining,73.97,Sample Food & Dining expense
+2026-01-10,Food & Dining,52.47,Sample Food & Dining expense
+2026-01-11,Food & Dining,53.66,Sample Food & Dining expense
+2026-01-11,Food & Dining,67.44,Sample Food & Dining expense
+2026-01-11,Transportation,51.26,Sample Transportation expense
+2026-01-12,Transportation,36.49,Sample Transportation expense
+2026-01-13,Food & Dining,42.05,Sample Food & Dining expense
+2026-01-13,Shopping,187.95,Sample Shopping expense
+2026-01-14,Transportation,18.12,Sample Transportation expense
+2026-01-15,Food & Dining,75.84,Sample Food & Dining expense
+2026-01-16,Food & Dining,61.12,Sample Food & Dining expense
+2026-01-17,Transportation,49.83,Sample Transportation expense
+2026-01-18,Food & Dining,50.32,Sample Food & Dining expense
+2026-01-19,Food & Dining,25.73,Sample Food & Dining expense
+2026-01-20,Transportation,31.75,Sample Transportation expense
+2026-01-20,Food & Dining,44.92,Sample Food & Dining expense
+2026-01-20,Shopping,213.67,Sample Shopping expense
+2026-01-21,Food & Dining,58.85,Sample Food & Dining expense
+2026-01-22,Food & Dining,79.92,Sample Food & Dining expense
+2026-01-22,Food & Dining,33.09,Sample Food & Dining expense
+2026-01-22,Shopping,65.09,Sample Shopping expense
+2026-01-23,Food & Dining,45.13,Sample Food & Dining expense
+2026-01-24,Transportation,48.03,Sample Transportation expense
+2026-01-25,Entertainment,73.02,Sample Entertainment expense
+2026-01-25,Transportation,21.06,Sample Transportation expense
+2026-01-26,Shopping,229.17,Sample Shopping expense
+2026-01-27,Entertainment,50.66,Sample Entertainment expense
+2026-01-28,Food & Dining,28.71,Sample Food & Dining expense
+2026-01-28,Shopping,136.44,Sample Shopping expense
+2026-01-28,Shopping,185.02,Sample Shopping expense
+2026-01-28,Health,70.75,Sample Health expense
+2026-01-29,Entertainment,89.62,Sample Entertainment expense
+2026-01-29,Shopping,157.56,Sample Shopping expense
+2026-01-29,Shopping,202.64,Sample Shopping expense
+2026-01-30,Transportation,43.26,Sample Transportation expense
+2026-01-30,Shopping,95.31,Sample Shopping expense
+2026-01-30,Entertainment,86.92,Sample Entertainment expense
+2026-01-30,Food & Dining,42.72,Sample Food & Dining expense
+2026-01-31,Food & Dining,35.11,Sample Food & Dining expense
+2026-01-31,Shopping,50.01,Sample Shopping expense
+2026-01-31,Food & Dining,38.57,Sample Food & Dining expense
+2026-02-01,Entertainment,29.72,Sample Entertainment expense
+2026-02-01,Transportation,35.63,Sample Transportation expense
+2026-02-02,Food & Dining,71.64,Sample Food & Dining expense
+2026-02-02,Transportation,43.99,Sample Transportation expense
+2026-02-02,Shopping,35.97,Sample Shopping expense
+2026-02-02,Shopping,164.31,Sample Shopping expense
+2026-02-03,Food & Dining,36.34,Sample Food & Dining expense
+2026-02-03,Entertainment,137.42,Sample Entertainment expense
+2026-02-03,Health,56.17,Sample Health expense
+2026-02-03,Entertainment,95.5,Sample Entertainment expense
+2026-02-04,Transportation,25.78,Sample Transportation expense
+2026-02-04,Transportation,30.04,Sample Transportation expense
+2026-02-05,Entertainment,135.8,Sample Entertainment expense
+2026-02-05,Shopping,258.18,Sample Shopping expense
+2026-02-05,Shopping,168.32,Sample Shopping expense
+2026-02-06,Food & Dining,42.05,Sample Food & Dining expense
+2026-02-07,Food & Dining,29.67,Sample Food & Dining expense
+2026-02-07,Food & Dining,43.99,Sample Food & Dining expense
+2026-02-07,Food & Dining,75.27,Sample Food & Dining expense
+2026-02-07,Food & Dining,80.54,Sample Food & Dining expense
+2026-02-08,Food & Dining,16.56,Sample Food & Dining expense
+2026-02-08,Food & Dining,50.25,Sample Food & Dining expense
+2026-02-08,Health,50.5,Sample Health expense
+2026-02-09,Entertainment,151.02,Sample Entertainment expense
+2026-02-10,Shopping,175.58,Sample Shopping expense
+2026-02-10,Food & Dining,45.45,Sample Food & Dining expense
+2026-02-12,Transportation,25.27,Sample Transportation expense
+2026-02-12,Transportation,38.18,Sample Transportation expense
+2026-02-13,Entertainment,43.56,Sample Entertainment expense
+2026-02-14,Food & Dining,12.45,Sample Food & Dining expense
+2026-02-14,Food & Dining,60.6,Sample Food & Dining expense
+2026-02-14,Health,54.61,Sample Health expense
+2026-02-15,Food & Dining,61.62,Sample Food & Dining expense
+2026-02-17,Shopping,171.37,Sample Shopping expense
+2026-02-17,Food & Dining,83.38,Sample Food & Dining expense
+2026-02-17,Entertainment,68.86,Sample Entertainment expense
+2026-02-18,Food & Dining,58.52,Sample Food & Dining expense
+2026-02-18,Food & Dining,41.68,Sample Food & Dining expense
+2026-02-18,Transportation,31.92,Sample Transportation expense
+2026-02-19,Shopping,196.44,Sample Shopping expense
+2026-02-19,Transportation,43.06,Sample Transportation expense
+2026-02-20,Shopping,212.22,Sample Shopping expense
+2026-02-20,Transportation,46.49,Sample Transportation expense
+2026-02-21,Food & Dining,28.8,Sample Food & Dining expense
+2026-02-21,Shopping,96.8,Sample Shopping expense
+2026-02-21,Transportation,43.72,Sample Transportation expense
+2026-02-22,Food & Dining,47.28,Sample Food & Dining expense
+2026-02-22,Food & Dining,46.78,Sample Food & Dining expense
+2026-02-22,Transportation,25.48,Sample Transportation expense
+2026-02-22,Food & Dining,54.83,Sample Food & Dining expense
+2026-02-23,Food & Dining,28.52,Sample Food & Dining expense
+2026-02-24,Transportation,44.07,Sample Transportation expense
+2026-02-24,Transportation,45.37,Sample Transportation expense
+2026-02-25,Food & Dining,40.67,Sample Food & Dining expense
+2026-02-26,Food & Dining,53.86,Sample Food & Dining expense
+2026-02-26,Transportation,35.67,Sample Transportation expense
+2026-02-27,Health,68.05,Sample Health expense
+2026-02-27,Transportation,32.82,Sample Transportation expense
+2026-02-27,Food & Dining,27.78,Sample Food & Dining expense
+2026-02-27,Entertainment,64.85,Sample Entertainment expense
+2026-02-28,Food & Dining,65.61,Sample Food & Dining expense
+2026-02-28,Food & Dining,54.52,Sample Food & Dining expense
+2026-03-01,Health,92.14,Sample Health expense
+2026-03-01,Food & Dining,37.51,Sample Food & Dining expense
+2026-03-01,Food & Dining,63.37,Sample Food & Dining expense
+2026-03-02,Food & Dining,83.24,Sample Food & Dining expense
+2026-03-02,Utilities,164.58,Sample Utilities expense
+2026-03-03,Utilities,173.51,Sample Utilities expense
+2026-03-03,Food & Dining,11.56,Sample Food & Dining expense
+2026-03-04,Transportation,32.41,Sample Transportation expense
+2026-03-04,Food & Dining,14.49,Sample Food & Dining expense
+2026-03-04,Shopping,143.96,Sample Shopping expense
+2026-03-05,Transportation,18.76,Sample Transportation expense
+2026-03-06,Food & Dining,71.23,Sample Food & Dining expense
+2026-03-07,Food & Dining,29.21,Sample Food & Dining expense
+2026-03-07,Transportation,38.28,Sample Transportation expense
+2026-03-08,Entertainment,74.16,Sample Entertainment expense
+2026-03-08,Shopping,101.88,Sample Shopping expense
+2026-03-09,Food & Dining,57.13,Sample Food & Dining expense
+2026-03-09,Entertainment,152.97,Sample Entertainment expense
+2026-03-09,Food & Dining,26.46,Sample Food & Dining expense
+2026-03-10,Food & Dining,23.69,Sample Food & Dining expense
+2026-03-11,Food & Dining,41.28,Sample Food & Dining expense
+2026-03-12,Food & Dining,28.04,Sample Food & Dining expense
+2026-03-12,Entertainment,119.19,Sample Entertainment expense
+2026-03-12,Transportation,41.79,Sample Transportation expense
+2026-03-12,Shopping,217.55,Sample Shopping expense
+2026-03-13,Transportation,36.46,Sample Transportation expense
+2026-03-14,Shopping,48.96,Sample Shopping expense
+2026-03-14,Food & Dining,33.78,Sample Food & Dining expense
+2026-03-14,Entertainment,100.68,Sample Entertainment expense
+2026-03-15,Transportation,33.66,Sample Transportation expense
+2026-03-15,Food & Dining,40.91,Sample Food & Dining expense
+2026-03-15,Food & Dining,51.22,Sample Food & Dining expense
+2026-03-16,Food & Dining,13.71,Sample Food & Dining expense
+2026-03-16,Transportation,28.18,Sample Transportation expense
+2026-03-16,Food & Dining,17.58,Sample Food & Dining expense
+2026-03-16,Health,93.15,Sample Health expense
+2026-03-17,Health,79.15,Sample Health expense
+2026-03-18,Entertainment,45.91,Sample Entertainment expense
+2026-03-19,Shopping,75.09,Sample Shopping expense
+2026-03-19,Transportation,19.54,Sample Transportation expense
+2026-03-20,Transportation,28.19,Sample Transportation expense
+2026-03-20,Food & Dining,22.84,Sample Food & Dining expense
+2026-03-20,Transportation,34.75,Sample Transportation expense
+2026-03-21,Shopping,162.35,Sample Shopping expense
+2026-03-21,Transportation,27.96,Sample Transportation expense
+2026-03-21,Food & Dining,83.76,Sample Food & Dining expense
+2026-03-21,Transportation,35.49,Sample Transportation expense
+2026-03-23,Transportation,23.21,Sample Transportation expense
+2026-03-23,Transportation,44.63,Sample Transportation expense
+2026-03-23,Entertainment,50.0,Sample Entertainment expense
+2026-03-24,Shopping,136.08,Sample Shopping expense
+2026-03-25,Food & Dining,58.28,Sample Food & Dining expense
+2026-03-26,Entertainment,65.1,Sample Entertainment expense
+2026-03-26,Food & Dining,41.56,Sample Food & Dining expense
+2026-03-27,Health,100.32,Sample Health expense
+2026-03-27,Transportation,20.61,Sample Transportation expense
+2026-03-28,Transportation,43.24,Sample Transportation expense
+2026-03-29,Transportation,34.42,Sample Transportation expense
+2026-03-29,Transportation,33.45,Sample Transportation expense
+2026-03-29,Food & Dining,25.2,Sample Food & Dining expense
+2026-03-30,Shopping,98.04,Sample Shopping expense
+2026-03-30,Entertainment,79.86,Sample Entertainment expense
+2026-03-31,Shopping,99.65,Sample Shopping expense
+2026-03-31,Food & Dining,55.2,Sample Food & Dining expense
+2026-03-31,Health,63.94,Sample Health expense
+2026-04-01,Transportation,34.54,Sample Transportation expense
+2026-04-01,Food & Dining,68.54,Sample Food & Dining expense
+2026-04-02,Transportation,28.41,Sample Transportation expense
+2026-04-02,Food & Dining,63.63,Sample Food & Dining expense
+2026-04-02,Utilities,91.98,Sample Utilities expense
+2026-04-02,Entertainment,27.77,Sample Entertainment expense
+2026-04-03,Entertainment,135.8,Sample Entertainment expense
+2026-04-03,Transportation,41.37,Sample Transportation expense
+2026-04-03,Shopping,265.99,Sample Shopping expense
+2026-04-03,Transportation,17.64,Sample Transportation expense
+2026-04-04,Shopping,240.73,Sample Shopping expense
+2026-04-04,Transportation,36.17,Sample Transportation expense
+2026-04-04,Transportation,43.62,Sample Transportation expense
+2026-04-05,Shopping,263.67,Sample Shopping expense
+2026-04-05,Food & Dining,70.1,Sample Food & Dining expense
+2026-04-05,Food & Dining,58.1,Sample Food & Dining expense
+2026-04-05,Transportation,19.3,Sample Transportation expense
+2026-04-06,Shopping,237.43,Sample Shopping expense
+2026-04-06,Transportation,28.27,Sample Transportation expense
+2026-04-06,Entertainment,128.68,Sample Entertainment expense
+2026-04-08,Shopping,270.64,Sample Shopping expense
+2026-04-09,Transportation,20.02,Sample Transportation expense
+2026-04-10,Transportation,42.67,Sample Transportation expense
+2026-04-11,Food & Dining,71.43,Sample Food & Dining expense
+2026-04-12,Transportation,32.7,Sample Transportation expense
+2026-04-12,Food & Dining,42.23,Sample Food & Dining expense
+2026-04-13,Food & Dining,16.89,Sample Food & Dining expense
+2026-04-13,Shopping,180.94,Sample Shopping expense
+2026-04-14,Transportation,38.54,Sample Transportation expense
+2026-04-14,Food & Dining,59.48,Sample Food & Dining expense
+2026-04-15,Food & Dining,11.61,Sample Food & Dining expense
+2026-04-15,Shopping,248.56,Sample Shopping expense
+2026-04-15,Food & Dining,44.56,Sample Food & Dining expense
+2026-04-16,Health,47.86,Sample Health expense
+2026-04-16,Health,81.95,Sample Health expense
+2026-04-16,Transportation,27.86,Sample Transportation expense
+2026-04-17,Shopping,58.28,Sample Shopping expense
+2026-04-17,Transportation,30.04,Sample Transportation expense
+2026-04-17,Food & Dining,64.25,Sample Food & Dining expense
+2026-04-17,Food & Dining,74.23,Sample Food & Dining expense
+2026-04-18,Food & Dining,54.11,Sample Food & Dining expense
+2026-04-18,Entertainment,28.76,Sample Entertainment expense
+2026-04-19,Shopping,249.48,Sample Shopping expense
+2026-04-19,Entertainment,54.46,Sample Entertainment expense
+2026-04-19,Shopping,85.3,Sample Shopping expense
+2026-04-19,Food & Dining,30.05,Sample Food & Dining expense
+2026-04-20,Shopping,187.98,Sample Shopping expense
+2026-04-21,Entertainment,26.58,Sample Entertainment expense
+2026-04-21,Transportation,21.41,Sample Transportation expense
+2026-04-21,Shopping,111.27,Sample Shopping expense
+2026-04-22,Food & Dining,21.04,Sample Food & Dining expense
+2026-04-22,Health,68.26,Sample Health expense
+2026-04-22,Shopping,232.44,Sample Shopping expense
+2026-04-23,Shopping,259.91,Sample Shopping expense
+2026-04-23,Health,47.68,Sample Health expense
+2026-04-23,Shopping,226.24,Sample Shopping expense
+2026-04-24,Health,34.2,Sample Health expense
+2026-04-24,Health,97.15,Sample Health expense
+2026-04-24,Entertainment,161.23,Sample Entertainment expense
+2026-04-24,Health,92.29,Sample Health expense
+2026-04-25,Food & Dining,41.17,Sample Food & Dining expense
+2026-04-25,Food & Dining,20.41,Sample Food & Dining expense
+2026-04-25,Transportation,45.11,Sample Transportation expense
+2026-04-26,Shopping,259.37,Sample Shopping expense
+2026-04-26,Food & Dining,28.87,Sample Food & Dining expense
+2026-04-28,Shopping,86.26,Sample Shopping expense
+2026-04-28,Food & Dining,74.17,Sample Food & Dining expense
+2026-04-28,Shopping,105.75,Sample Shopping expense
+2026-04-29,Food & Dining,14.45,Sample Food & Dining expense
+2026-04-29,Food & Dining,87.42,Sample Food & Dining expense
+2026-04-29,Food & Dining,28.99,Sample Food & Dining expense
+2026-04-30,Transportation,42.21,Sample Transportation expense
+2026-04-30,Entertainment,156.88,Sample Entertainment expense
+2026-04-30,Transportation,44.96,Sample Transportation expense
+2026-04-30,Food & Dining,42.84,Sample Food & Dining expense
+2026-05-01,Shopping,181.62,Sample Shopping expense
+2026-05-02,Food & Dining,39.47,Sample Food & Dining expense
+2026-05-02,Transportation,53.02,Sample Transportation expense
+2026-05-02,Shopping,56.96,Sample Shopping expense
+2026-05-03,Utilities,216.13,Sample Utilities expense
+2026-05-03,Transportation,31.8,Sample Transportation expense
+2026-05-03,Food & Dining,20.39,Sample Food & Dining expense
+2026-05-04,Food & Dining,27.32,Sample Food & Dining expense
+2026-05-04,Utilities,215.12,Sample Utilities expense
+2026-05-04,Food & Dining,36.66,Sample Food & Dining expense
+2026-05-04,Health,91.21,Sample Health expense
